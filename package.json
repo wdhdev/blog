@@ -10,11 +10,11 @@
         "astro": "astro"
     },
     "dependencies": {
-        "@astrojs/check": "0.9.10",
-        "@astrojs/mdx": "7.0.5",
-        "@astrojs/rss": "4.0.19",
-        "@astrojs/sitemap": "3.7.3",
-        "astro": "7.1.6",
+        "@astrojs/check": "0.9.12",
+        "@astrojs/mdx": "7.0.8",
+        "@astrojs/rss": "4.0.20",
+        "@astrojs/sitemap": "3.7.8",
+        "astro": "7.5.1",
         "typescript": "6.0.3"
     }
 }
